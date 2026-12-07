@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation form</title>
+    <link rel="stylesheet" href="Restyle.css">
+</head>
+<body>
+    <form action="Done.html">
+        <h1>Reservation Form</h1>
+        <div class="A">
+        <label for="name">Enter your Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        </div>
+        <div class="B">
+            <label for="number">Enter your mobile number:</label>
+            <input type="tel" id="number" maxlength="10" placeholder="0000000000">
+        </div>
+        <div class="C">
+            <label for="email">Enter your email:</label>
+            <input type="email" id="email" required>
+        </div>
+        <div class="D">
+            <label for="person">Enter no. of guests:</label>
+            <input type="number" id="person" min="1" required>
+        </div>
+        <div class="E">
+            <label for="date">Enter reservation date:</label>
+            <input type="date" id="date" required>
+        </div>
+        <div class="F">
+            <label for="time">Enter time to visit:</label>
+            <input type="time" id="time" required>
+        </div>
+        <div class="G">
+            <label for="special">Select your occasion:</label>
+            <section>
+            <input type="checkbox" name="special" id="Birthday" >
+            <label for="Birthday">Birthday</label>
+            <input type="checkbox" name="special" id="Aniversary" >
+            <label for="Aniversary">Aniversary</label>
+            <input type="checkbox" name="special" id="Other" >
+            <label for="Other">Other</label>
+            </section>
+        </div>
+        <div>
+            <label for="Request">Any special request:</label>
+            <input type="textarea" name="Request" id="Request" rows="5" cols="40">
+        </div>
+        <div class="submit">
+           <input type="submit">
+        </div>
+
+    </form>
+</body>
+</html>

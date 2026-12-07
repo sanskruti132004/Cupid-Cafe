@@ -1,0 +1,77 @@
+body{
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    background-color: rgba(239, 198, 244, 0.306);
+    
+}
+
+h1{
+    color: brown;
+    background-color: rgba(255, 255, 255, 0.747);
+}
+
+label{
+    color: rgb(52, 44, 32);
+    font-size:20px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+
+ input{
+    background-color: rgba(255, 255, 255, 0.747);
+    height: 30px;
+    width:300px;
+    border-color: brown;
+    border-width:3px;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+.A,.B,.C,.D,.E,.F, div{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.G{
+    font-size: small;
+}
+
+.G input{
+    width:10px;
+    height:10px;
+    margin-top:20px;
+}
+.G section label{
+    color: rgb(142, 84, 95);
+}
+
+section{
+    margin-left:10px;
+    margin-right:15px;
+}
+
+.submit input{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    margin-top:30px;
+    margin-bottom:40px;
+    color: rgb(231, 214, 214);
+    background-color: rgb(135, 29, 29);
+    font-weight:bold ;
+    border-color:rgb(231, 214, 214);
+    transition:transform 0.3s ease;
+    
+}
+
+.submit input:hover{
+    background-color: rgb(24, 11, 11);
+    transform:scale(1.08);
+}
+
