@@ -2,7 +2,7 @@ body{
     margin:0;
 }
 #page1{
-   background-image:url("shop4.gif");
+   background-image:url("cafeimages/shop4.gif");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -28,7 +28,7 @@ body{
 }
 #page2{
     height:100vh;
-    background-image:url("shop3.gif");
+    background-image:url("cafeimages/shop3.gif");
     background-repeat:no-repeat;
     background-size: cover;
     background-position:center;
